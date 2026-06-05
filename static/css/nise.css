@@ -1112,53 +1112,6 @@ strong, b { font-weight: 700; }
 }
 .nise-tile__material .icon { color: var(--muted); font-size: 0.85em; }
 
-/* ============================================================ bibtex */
-.nise-bibtex-wrap { margin: 1.5rem auto 0; position: relative; max-width: var(--maxw-narrow); }
-.nise-bibtex {
-  position: relative;
-  background: #f5f5f5;
-  color: var(--ink);
-  border-radius: 10px;
-  padding: 1.4rem 1.5rem;
-  overflow-x: auto;
-  border: 1px solid var(--rule-2);
-}
-.nise-bibtex pre {
-  margin: 0;
-  font-family: var(--font-mono);
-  font-size: 0.86rem;
-  line-height: 1.65;
-  white-space: pre;
-  color: var(--ink);
-  background: transparent;
-  padding: 0;
-}
-/* subdued, monochrome-leaning syntax tokens on the light block */
-.nise-bibtex .tok-at   { color: #8a4b1f; }
-.nise-bibtex .tok-key  { color: #3a6b4c; }
-.nise-bibtex .tok-str  { color: var(--ink-soft); }
-.nise-copy {
-  position: absolute;
-  top: 0.8rem; right: 0.8rem;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  font-family: var(--font-body);
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  font-weight: 600;
-  color: var(--ink-soft);
-  background: #fff;
-  border: 1px solid var(--rule-2);
-  border-radius: 8px;
-  padding: 0.34rem 0.6rem;
-  cursor: pointer;
-  transition: background 150ms var(--ease), color 150ms var(--ease), border-color 150ms var(--ease);
-}
-.nise-copy:hover { background: var(--pill); border-color: var(--pill); color: #fff; }
-.nise-copy.is-copied { background: #2f6b4f; border-color: #2f6b4f; color: #fff; }
-
 /* ============================================================ footer */
 .nise-footer {
   border-top: 1px solid var(--rule);
